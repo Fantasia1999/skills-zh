@@ -1,0 +1,56 @@
+{
+  "files": {
+    "doc-coauthoring/SKILL.md": {
+      "src_sha256": "2e47d78846faeea4a56e9809c52700087a15a2155a3f293a3efbaded81398ef4"
+    },
+    "skill-creator/SKILL.md": {
+      "src_sha256": "ba8bebb2c085444120743af8dc859dd7c2592d6290e93aa5e1c08403109bdce7"
+    },
+    "pdf/SKILL.md": {
+      "src_sha256": "9f78b8359fbd4943ad260a7a1e436e5a96503406d6c34e99f69223d647d85b9c"
+    },
+    "claude-api/SKILL.md": {
+      "src_sha256": "1ec3d558d3364ac7f768471055ded521f95bdb0f3e7239be9e4c8e0b219c587e"
+    },
+    "brand-guidelines/SKILL.md": {
+      "src_sha256": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe"
+    },
+    "theme-factory/SKILL.md": {
+      "src_sha256": "c35893e221e28895c52143cc11bf30e41a44817796b39d4b15727dadc9796552"
+    },
+    "docx/SKILL.md": {
+      "src_sha256": "cfbabd72b1aec7dfaad988fb6e5e16b27dc744b9a00cae15db9045e95f53903e"
+    },
+    "algorithmic-art/SKILL.md": {
+      "src_sha256": "3bc4092c09804853186524c826bc0621b940bb6122c05b84496dff95388e6eef"
+    },
+    "xlsx/SKILL.md": {
+      "src_sha256": "dd316db7785a6be12966c2a2d848931fbf5f518b3cdb0a66fa62ee835ead1cfc"
+    },
+    "internal-comms/SKILL.md": {
+      "src_sha256": "067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475"
+    },
+    "canvas-design/SKILL.md": {
+      "src_sha256": "a1f288079624402f30682753c1d43920b6664785698d21d3e7aa197450a6448b"
+    },
+    "mcp-builder/SKILL.md": {
+      "src_sha256": "0f4592dcb53cf2b5d6b7febee6b4152018b565551a1c29e3c612f57b218ab295"
+    },
+    "pptx/SKILL.md": {
+      "src_sha256": "e5b0df918cbe9d62508b3cf808d73899633f82fc19f6258a25ef9f0de7e62125"
+    },
+    "web-artifacts-builder/SKILL.md": {
+      "src_sha256": "81c5002c6643b0de7b8710b00e7a9038daa6fb9b68d59870ee6adb12da8d10f8"
+    },
+    "slack-gif-creator/SKILL.md": {
+      "src_sha256": "2efca615ce55a3edd8fc05c779068a8085816617991987e446606403cd3abb22"
+    },
+    "webapp-testing/SKILL.md": {
+      "src_sha256": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2"
+    },
+    "frontend-design/SKILL.md": {
+      "src_sha256": "b81e2ff87ed8fa4d6c377ccb127a7254c9e6a77e3ae94f21e6b514f7bb2945a0"
+    }
+  },
+  "upstream_repo_head": "7029232b9212482c0476da354b83364bd28fab2f"
+}

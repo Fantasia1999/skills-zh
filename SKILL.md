@@ -28,7 +28,7 @@ git pull --ff-only
 
 ### 2) 执行翻译（增量或全量）
 
-增量同步（推荐）：
+增量同步（推荐，基于 SHA-256 内容哈希）：
 
 ```bash
 bash scripts/update_from_upstream.sh --incremental --upstream /path/to/anthropic-skills-repo/skills
@@ -84,4 +84,4 @@ skills-zh/
 
 - `gemini: command not found`：先安装 Gemini CLI 并确认 PATH。
 - 登录失效：执行一次 `gemini` 交互登录后再重试。
-- 单个文件翻译失败：可重跑 `--incremental`，脚本会跳过已完成文件。
+- 单个文件翻译失败：可重跑 `--incremental`，脚本会按 `.translation-state.json` 的哈希状态跳过未变化文件。
